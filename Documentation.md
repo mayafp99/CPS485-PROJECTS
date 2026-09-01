@@ -1,6 +1,14 @@
 # Weekly Progress Details
 
 ## Week 1: 08/25
+> Mainly focused on UI development and reworking script drafts.
+- Solidified structure of main gameplay screen, broken down into individual reusable elements for ease of coding. Provided a preliminary wireframe sketch.
+- Narrowed down initial menu options: what will be adjustable through the settings? How far back will text logs display?
+- Investigated various `GODOT` plugins and frameworks to streamline development. Investigated both `ESCORIA` and `POPOCHIU`, the latter of which will be used.
+
+`POPOCHIU` is a `GODOT PLUGIN` that will enable easy implementation of **point'n'click** functionalities (mouse click input trigger and item acceptance of input trigger), as well as streamlined sprite and BGM/SFX management. Further `POPOCHIU` documentation can be found [here](https://carenalgas.github.io/popochiu/).
+
+The game's story and script is being written in `SCRIVENER`. The script structure is currently split into scene-by-scene dialogue, listing out every clickable object and the dialogue resulting from the interaction. Inter-character dialogue is written in subsections (screenshots will be added later).
 
 ## Week 2: 09/01
 
