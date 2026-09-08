@@ -11,6 +11,13 @@
 The game's story and script is being written in `SCRIVENER`. The script structure is currently split into scene-by-scene dialogue, listing out every clickable object and the dialogue resulting from the interaction. Inter-character dialogue is written in subsections (screenshots will be added later).
 
 ## Week 2: 09/01
+> Created grey-box style wireframes for each of the three main gameplay screens' UI. Continued reworking script drafts.
+### Wireframes:
+![primary gameplay UI wireframe](https://github.com/mayafp99/CPS485-PROJECTS/blob/main/MAIN.png)
+
+![in-dialogue gameplay UI wireframe](https://github.com/mayafp99/CPS485-PROJECTS/blob/main/MAIN_DIALOGUE.png)
+
+![unattached dialogue gameplay UI](https://github.com/mayafp99/CPS485-PROJECTS/blob/main/MAIN_MONO.png)
 
 ## Week 3: 09/08
 
