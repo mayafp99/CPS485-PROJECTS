@@ -20,7 +20,15 @@ The game's story and script is being written in `SCRIVENER`. The script structur
 ![unattached dialogue gameplay UI](https://github.com/mayafp99/CPS485-PROJECTS/blob/main/MAIN_MONO.png)
 
 ## Week 3: 09/08
+> Scripted and implemented demo of a reusable TextBox class to display main dialogue.
+- Utilized in-scene nodes to full functionality.
+- Utilized Tweening (text appearance animation) as an in-line, in-function instantiated variable due to Godot 4.0 and onwards deprecating Tween as a scene node option.
+- Applied temporary theming through theme overrides and uploaded custom font.
+### Script:
+![TextBox script](https://github.com/mayafp99/CPS485-PROJECTS/blob/main/TextBoxScript.png)
 
+### Demo:
+![TextBox demo](https://github.com/mayafp99/CPS485-PROJECTS/blob/main/TextBoxDemo.png)
 ## Week 4: 09/15
 
 ## Week 5: 09/22
