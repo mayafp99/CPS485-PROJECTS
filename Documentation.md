@@ -30,6 +30,13 @@ The game's story and script is being written in `SCRIVENER`. The script structur
 ### Demo:
 ![TextBox demo](https://github.com/mayafp99/CPS485-PROJECTS/blob/main/TextBoxDemo.png)
 ## Week 4: 09/15
+> Created and implemented full UI assets.
+- Utilized Godot's TextureButton to instantiate changes on hover and click as opposed to the default Button node.
+- Set all texture rendering to Nearest in order to preserve bitmap fonts and other sharp edges from .png format assets.
+
+
+https://github.com/user-attachments/assets/3106d790-b78f-419a-8b7a-1cf3512ab9b2
+
 
 ## Week 5: 09/22
 
