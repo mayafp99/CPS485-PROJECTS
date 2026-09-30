@@ -39,6 +39,16 @@ https://github.com/user-attachments/assets/3106d790-b78f-419a-8b7a-1cf3512ab9b2
 
 
 ## Week 5: 09/22
+#### Intro scene fully implemented and playable!
+- JSON-based dialogue system built ground-up.
+- Visuals consisting of personal photography and royalty-free/public domain bashed in Photopea and filtered in Dithermark.
+
+> **Current bug:** dialogue tween does not display full block upon unhandled input, skipping straight to the next instead.
+> **Possible fixes:** redefine tween scope, instantiate multiple tweens to handle start/stop and visible ratio signals, or re-implement animation with a timer or animationplayer node.
+
+Also considering changing main text display node type from Label to RichTextLabel to enable text effects and other customization.
+
+<sub> Screen recording is too large of a file for GitHub...</sub>
 
 ## Week 6: 09/29
 
