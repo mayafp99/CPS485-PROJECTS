@@ -51,11 +51,24 @@ Also considering changing main text display node type from Label to RichTextLabe
 <sub> Screen recording is too large of a file for GitHub...</sub>
 
 ## Week 6: 09/29
+> Bug fixes and visual development.
+- Tween bug was fixed, and input detection was globalized as a left-mouse-button click detector, allowing for the entire game to be played solely through the mouse.
+- Continued finding public domain images to use, photobashing, filtering, and implementing in the game without functionalities so as to get a feel for the look.
+<img width="949" height="492" alt="Screenshot 2026-10-07 164104" src="https://github.com/user-attachments/assets/f7c7559a-624b-490d-9945-fa0619e6b692" />
 
 ## Week 7: 10/06
+> Interaction system development and music.
+- The initial idea for the interaction system was Sprite2D based with Area2D and CollisionPolygon2D child nodes to make each element of the scene its own independent clickable object.
+- Godot's Area2D posed a massive issue with prioritization. Area2D's standard size caused nearby sprites to overlap, parsing a click on one through both, but only displaying one of the called dialogues. Any suggested fix for this required some sort of stack-style implementation (storing all sprites in an array and marking off those that have been interacted with, etc), which was a problem as there isn't an inherent order in the game--it's the player's choice!
+- The goal with this implementation was to globalize and de-clutter code as much as possible, but in trying to find something, the code just kept getting messier. So, the solution seemed to be implementing the clickable areas as ``buttons`` and using their built-in signal.
 
+- This week also marked the beginning of custom soundtracking for the game, as my friend very kindly volunteered to help create it.
+<img width="1002" height="565" alt="Screenshot 2026-10-07 164053" src="https://github.com/user-attachments/assets/18db1ff4-90cb-4d9c-a625-5b379a769634" />
+
+   
 ## Week 8: 10/13
-
+### Mid-autumn break
+Predominantly worked on concept art and sprite sketches.
 ## Week 9: 10/20
 
 ## Week 10: 10/27
