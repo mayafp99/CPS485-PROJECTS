@@ -69,16 +69,50 @@ Also considering changing main text display node type from Label to RichTextLabe
 ## Week 8: 10/13
 ### Mid-autumn break
 Predominantly worked on concept art and sprite sketches.
-## Week 9: 10/20
 
+## Week 9: 10/20
+> Setup for major gameplay implementation.
+- Converted all narrative and dialogue for the first chapter from the .scriv file to the necessary JSON formatting. Finished creating all background assets (photobashing backgrounds and setting the dithering filter).
+Also started the main menu, and drew some concept art/CGs.
+- Created and arranged all the buttons on the scenes, making sure the click target area was clipped to their shape.
+ 
 ## Week 10: 10/27
+> First major implementations.
+- Linked all JSON file contents to the embedded dialogue system (intro scenes and monologues).
+- Scripted all scene changes for linear dialogue display (intro scenes and monologues).
 
 ## Week 11: 11/03
-
+> Secondary UI implementation.
+- Implemented player decision-making system using the same JSON file format in combination with Godot's ButtonMenu resource to allow for branching dialogue and scenes.
+- Brought in a secondary UI for phone-messaging dialogue and decision-making. This proved a bit difficult, as additional custom signals had to be created to trigger the switch between UIs at the correct time. This also affected the choice-making in the secondary UI; the buttons showed up too early as both UIs, even when one was hidden, were processing their JSON files at the same time.
+  
 ## Week 12: 11/10
+> Scene transitions.
+- Implemented an autoload-based system for automated scene transitions using Godot's READY/PROCESSING/FINISHED states.
+- Created a simple loading screen, simply fading black in and out using the AnimationPlayer on a UI node.
+- Had to figure out the correct way to call the scene transition/loading screen. As some scenes in the game have linear dialogue and some have buttons to be pressed, it was difficult to just put the signal call towards the same node it would come from; this would work on the former case, not the latter. So, I spent some time coming up with a solution:
+  1. For every single scene, upon instantiation, the built-in .getChild() method would run through and index a counter for each child node of type TextureButton present (these are each scene's clickable elements).
+  2. A new custom function would be placed in the main script; for every node of type TextureButton pressed by the player, it would be added to an array.
+  3. Each time an item was added to the array, it was compared to the index.
+  4. When the number of items clicked was equal to the index, the transition autoload waits for the JSON file to process an "end" key with a blank display value.
+  5. The "end" key calls the autoload signal, which pulls up the next scene.
+  6. In the case of scenes containing only linear dialogue, the index remains at 0, and the "end" key still just calls the next scene once the dialogue is over.
+It's a tad contrived and I'll do my best to optimize it as I continue to work on the game, but it's entirely my own, so I'm proud of making it work nonetheless!!!
 
 ## Week 13: 11/17
+> Sprites, main menu, and options.
+- Finished putting in all JSON dialogue and button functions.
+- Added sprites and portraits during dialogue.
+- Finished the main menu and linked it to the opening scene.
+- Started a basic settings/options menu, but it kept freezing up Godot and crashing my laptop whenever I tried to test larger-scale changes (font size changes, save files, the like). Hopefully once I clean out my computer and update Godot I have some more luck.
 
 ## Week 14: 11/24
-
+> Final Tweaks
+- Ironed out a temporary fix for buggy choice-making mechanics when switching between UIs, made sure all file paths were in-place for reading and displaying dialogue, and put in all background music.
+> First version of trailer made!
+- Mostly through fooling around on CapCut with an abstract idea and an atmosphere in mind.
+- Aimed to supplement the tri-fold board and expose those less familiar with the genre to the nature of visual novels.
+- Briefly showcases the technical systems created in action without delving too deeply into the code.
+  
 ## Week 15: 12/01
+Final preparations for showcasing! Finalized basic system diagrams and made the tri-fold board. Woohoo!!!
