@@ -75,17 +75,21 @@ Predominantly worked on concept art and sprite sketches.
 - Converted all narrative and dialogue for the first chapter from the .scriv file to the necessary JSON formatting. Finished creating all background assets (photobashing backgrounds and setting the dithering filter).
 Also started the main menu, and drew some concept art/CGs.
 - Created and arranged all the buttons on the scenes, making sure the click target area was clipped to their shape.
- 
+<img width="1218" height="634" alt="image" src="https://github.com/user-attachments/assets/d4f8dfd0-0f96-4f83-b584-255fc982ac5c" />
+
+
+
 ## Week 10: 10/27
 > First major implementations.
 - Linked all JSON file contents to the embedded dialogue system (intro scenes and monologues).
 - Scripted all scene changes for linear dialogue display (intro scenes and monologues).
+<img width="305" height="679" alt="image" src="https://github.com/user-attachments/assets/2c4af294-15b5-42be-9c86-7ca3bb48922a" />
 
 ## Week 11: 11/03
 > Secondary UI implementation.
 - Implemented player decision-making system using the same JSON file format in combination with Godot's ButtonMenu resource to allow for branching dialogue and scenes.
 - Brought in a secondary UI for phone-messaging dialogue and decision-making. This proved a bit difficult, as additional custom signals had to be created to trigger the switch between UIs at the correct time. This also affected the choice-making in the secondary UI; the buttons showed up too early as both UIs, even when one was hidden, were processing their JSON files at the same time.
-  
+
 ## Week 12: 11/10
 > Scene transitions.
 - Implemented an autoload-based system for automated scene transitions using Godot's READY/PROCESSING/FINISHED states.
