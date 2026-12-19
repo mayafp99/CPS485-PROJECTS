@@ -69,6 +69,7 @@ Also considering changing main text display node type from Label to RichTextLabe
 ## Week 8: 10/13
 ### Mid-autumn break
 Predominantly worked on concept art and sprite sketches.
+<img width="1711" height="871" alt="image" src="https://github.com/user-attachments/assets/a2afc44a-f6af-49e9-8fb9-48fe381fa7ae" />
 
 ## Week 9: 10/20
 > Setup for major gameplay implementation.
@@ -76,6 +77,8 @@ Predominantly worked on concept art and sprite sketches.
 Also started the main menu, and drew some concept art/CGs.
 - Created and arranged all the buttons on the scenes, making sure the click target area was clipped to their shape.
 <img width="1218" height="634" alt="image" src="https://github.com/user-attachments/assets/d4f8dfd0-0f96-4f83-b584-255fc982ac5c" />
+<img width="1198" height="648" alt="image" src="https://github.com/user-attachments/assets/f7182bb5-1039-481d-8bb2-6c48a319c956" />
+<img width="1200" height="800" alt="image" src="https://github.com/user-attachments/assets/a0e50aa3-f99b-4734-ba4b-7141bff0fdb7" />
 
 
 
@@ -83,12 +86,14 @@ Also started the main menu, and drew some concept art/CGs.
 > First major implementations.
 - Linked all JSON file contents to the embedded dialogue system (intro scenes and monologues).
 - Scripted all scene changes for linear dialogue display (intro scenes and monologues).
+<img width="1190" height="666" alt="image" src="https://github.com/user-attachments/assets/caf84f02-7f24-4ec5-a98c-45805815c45f" />
 <img width="305" height="679" alt="image" src="https://github.com/user-attachments/assets/2c4af294-15b5-42be-9c86-7ca3bb48922a" />
 
 ## Week 11: 11/03
 > Secondary UI implementation.
 - Implemented player decision-making system using the same JSON file format in combination with Godot's ButtonMenu resource to allow for branching dialogue and scenes.
 - Brought in a secondary UI for phone-messaging dialogue and decision-making. This proved a bit difficult, as additional custom signals had to be created to trigger the switch between UIs at the correct time. This also affected the choice-making in the secondary UI; the buttons showed up too early as both UIs, even when one was hidden, were processing their JSON files at the same time.
+<img width="1190" height="667" alt="image" src="https://github.com/user-attachments/assets/03d43b92-e42b-4e89-9a9f-51568f9d544e" />
 
 ## Week 12: 11/10
 > Scene transitions.
@@ -109,6 +114,7 @@ It's a tad contrived and I'll do my best to optimize it as I continue to work on
 - Added sprites and portraits during dialogue.
 - Finished the main menu and linked it to the opening scene.
 - Started a basic settings/options menu, but it kept freezing up Godot and crashing my laptop whenever I tried to test larger-scale changes (font size changes, save files, the like). Hopefully once I clean out my computer and update Godot I have some more luck.
+<img width="1187" height="673" alt="image" src="https://github.com/user-attachments/assets/5ef3edd1-c365-48db-9ee3-52bf365cd1e4" />
 
 ## Week 14: 11/24
 > Final Tweaks
